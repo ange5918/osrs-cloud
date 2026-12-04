@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.0: Dialog_open() 5 sub-conditions probe to float panel",
-      "version": "2.0-dlgprobe",
+      "desc": "v2.1: Dialog_open 5-way probe every 3s",
+      "version": "2.1-dlgprobe-timed",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "772545824260ec1bc01fe9ba75158c3cef027d64c62163f8de97d23b54ec7e67",
+      "sha256": "19901e0d75b0867680b81cbf906aaff65ee8b89bd90f66c2218755515707745f",
       "class": "org.example.FIsh"
     }
   ],
