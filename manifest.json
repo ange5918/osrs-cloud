@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v1.6: log(String) broadcasts to float panel",
-      "version": "1.6-logbroadcast",
+      "desc": "v1.7: log() broadcast + condprobe for line530",
+      "version": "1.7-condprobe",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "74675823673e2a330fe7647e3feb2be2c3d8e1d7e020cb9c9dcccb6322ca9213",
+      "sha256": "6ea49bb5e7de47d414b17b392be3a6c43d697747b4b5526f6edd7f399ae4905b",
       "class": "org.example.FIsh"
     }
   ],
