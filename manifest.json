@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 38,
+  "version": 39,
   "updated": "2026-12-04",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.1: Dialog_open 5-way probe every 3s",
-      "version": "2.1-dlgprobe-timed",
+      "desc": "v2.2: log() full-reflection broadcast (no android.jar needed at compile)",
+      "version": "2.2-reflectlog",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "19901e0d75b0867680b81cbf906aaff65ee8b89bd90f66c2218755515707745f",
+      "sha256": "e1f6775b0030ca322a135b591f11743dcee8066101565a16f64ea3638173448b",
       "class": "org.example.FIsh"
     }
   ],
