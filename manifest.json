@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 35,
+  "version": 36,
   "updated": "2026-12-04",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "C:/Fish 官方 Twilite API 版钓鱼脚本（org.example.FIsh，容器动态加载）; v1.1 修复 UNIVERSE 空壳 isPresent 早退",
-      "version": "1.1",
+      "desc": "C:/Fish 修复版源码编译(visible filter+删死代码); UNIVERSE 空壳不再早退; CLOUD_LOG 对齐",
+      "version": "1.2",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "e016ca2f022f8d70f848d8deda5206c6a36d229796442afc9604808f0dcb474b",
+      "sha256": "8e85c5b0c587bc5bb72e342d3e52e79a86fbfcd3e46187958c99f9d42e6d4887",
       "class": "org.example.FIsh"
     }
   ],
