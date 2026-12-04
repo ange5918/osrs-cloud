@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v1.1 smali patch (works tick driver) - for Optional.get stack trace diagnosis",
-      "version": "1.1",
+      "desc": "v1.4 ccprobe: log Interfaces.cc(UNIVERSE,3) result into float panel",
+      "version": "1.4-ccprobe",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "e016ca2f022f8d70f848d8deda5206c6a36d229796442afc9604808f0dcb474b",
+      "sha256": "1e06b51d44640681c1afe7751b5050c106fee7733efbca40e040706a6e82d4ab",
       "class": "org.example.FIsh"
     }
   ],
