@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v1.8: log() broadcast restored + condprobe line530",
-      "version": "1.8-logfix-condprobe",
+      "desc": "v1.9: log() broadcast + condprobe (line530) — floating panel debug",
+      "version": "1.9",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "dd67ba766dd9d6abd0070c7da23808bd7df9afd782badf9f7fa16d81ccf1a6c8",
+      "sha256": "d65e18b23c0f43ca04e23bf85eadf79e4a18d6cc974dcb6a04b9f9479e443f2d",
       "class": "org.example.FIsh"
     }
   ],
