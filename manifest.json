@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v1.9: log() broadcast + condprobe (line530) — floating panel debug",
-      "version": "1.9",
+      "desc": "v2.0: Dialog_open() 5 sub-conditions probe to float panel",
+      "version": "2.0-dlgprobe",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "d65e18b23c0f43ca04e23bf85eadf79e4a18d6cc974dcb6a04b9f9479e443f2d",
+      "sha256": "772545824260ec1bc01fe9ba75158c3cef027d64c62163f8de97d23b54ec7e67",
       "class": "org.example.FIsh"
     }
   ],
