@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v1.4 ccprobe: log Interfaces.cc(UNIVERSE,3) result into float panel",
-      "version": "1.4-ccprobe",
+      "desc": "v1.5 ccprobe: broadcast cc(UNIVERSE,3) result to float panel",
+      "version": "1.5-ccprobe-broadcast",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "1e06b51d44640681c1afe7751b5050c106fee7733efbca40e040706a6e82d4ab",
+      "sha256": "0d59f62d10042312e47594a4fa0aa1a4c255c47bf1394e2bb2713d3e4928bc77",
       "class": "org.example.FIsh"
     }
   ],
