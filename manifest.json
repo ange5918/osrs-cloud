@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v1.1 smali patch (works tick driver) - for Optional.get stack trace diagnosis",
-      "version": "1.1",
+      "desc": "v1.6: log(String) broadcasts to float panel",
+      "version": "1.6-logbroadcast",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "e016ca2f022f8d70f848d8deda5206c6a36d229796442afc9604808f0dcb474b",
+      "sha256": "74675823673e2a330fe7647e3feb2be2c3d8e1d7e020cb9c9dcccb6322ca9213",
       "class": "org.example.FIsh"
     }
   ],
