@@ -1,7 +1,7 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 42,
-  "updated": "2026-12-04",
+  "version": 44,
+  "updated": "2026-12-06",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
     {
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.5: PC源码清理诊断log + reflect log broadcast + Stream.toList compat",
-      "version": "2.5-clean",
+      "desc": "v2.6: 重编自 C:/Fish 源码；适配 APK cc() packed-id 拆包真值修复（UNIVERSE 对话框判定）",
+      "version": "2.6-ccfix",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "03c928589d99dab33fbd051b91bdc2b760f8d5b2bfb50b5957b555a6aa2a3ae4",
+      "sha256": "f1e27b6023d11d316fb032bfeae90fa00fe511011abe33f285801e0192066c4f",
       "class": "org.example.FIsh"
     }
   ],
