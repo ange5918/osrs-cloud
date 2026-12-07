@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 46,
+  "version": 47,
   "updated": "2026-12-07",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.8: 用 d8 36.0.0(D8 8.10.9)+--lib android-35.jar 重编，修复 v2.7 用旧 r8 8.3.37 导致的 Stream NoSuchMethodError(getInputStream) 方法引用错位",
-      "version": "2.8-d8fix",
+      "desc": "v2.9: 源码 Std Stream.toList()->collect(Collectors.toList())，修复 Android 9/API28 无 java.util.stream.Stream.toList() 的 NoSuchMethodError；保留 Twilite view 的 toList()",
+      "version": "2.9-api28fix",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "c02c20e5dedbc010fb8af38f01849789bdd7c1ea739e3f2fd1deb792fe409fdb",
+      "sha256": "40fbf0360cb0e31ad733fc739f45ee8ec4d7122f28d89d0cf5180256e9181797",
       "class": "org.example.FIsh"
     }
   ],
