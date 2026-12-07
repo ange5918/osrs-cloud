@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 50,
+  "version": 51,
   "updated": "2026-12-07",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.12: 修复 inventory_action 重复查询导致 size 与 get 不一致(Iterable 动态变化) IndexOutOfBounds; 改为缓存 list + isEmpty 检查 + get(min(ii,i-1)); 含 v2.11 nextInt 边界修复",
-      "version": "2.12-listcache",
+      "desc": "v2.13: inventory_action(String...) 缓存一次 named 列表，修复 count()==1 与 collect().get(0) 二次查询导致 IndexOutOfBounds; 含 v2.12 listcache + v2.11 nextInt 边界修复",
+      "version": "2.13-invcache2",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "4419fc5d8562d16d9ff88dfbabfe63d649f507958b4e8d414f1bee135e874c5a",
+      "sha256": "22f5be107cb016fb34aa8b2302fc5920c637fa44ff79abb2ea58fa978796d292",
       "class": "org.example.FIsh"
     }
   ],
