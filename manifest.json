@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 49,
+  "version": 50,
   "updated": "2026-12-07",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.11: 修复 inventory_action 的 Random.nextInt(1,i-1) 当 i<=2 时 bound<=origin 抛 IllegalArgumentException 每 tick 刷屏(背包复活后暴露); 改为 i<=1?0:nextInt(1,i)",
-      "version": "2.11-randfix",
+      "desc": "v2.12: 修复 inventory_action 重复查询导致 size 与 get 不一致(Iterable 动态变化) IndexOutOfBounds; 改为缓存 list + isEmpty 检查 + get(min(ii,i-1)); 含 v2.11 nextInt 边界修复",
+      "version": "2.12-listcache",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "843f0a4151be871cd80f41cf22686ac3e4334c85d61ce350f1303f73bf51015e",
+      "sha256": "4419fc5d8562d16d9ff88dfbabfe63d649f507958b4e8d414f1bee135e874c5a",
       "class": "org.example.FIsh"
     }
   ],
