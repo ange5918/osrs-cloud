@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 47,
+  "version": 48,
   "updated": "2026-12-07",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.9: 源码 Std Stream.toList()->collect(Collectors.toList())，修复 Android 9/API28 无 java.util.stream.Stream.toList() 的 NoSuchMethodError；保留 Twilite view 的 toList()",
-      "version": "2.9-api28fix",
+      "desc": "v2.10: 删除 CombatInterface._0_TEXT 那行 .get().interact(\"perform\") —— widget 空壳时 Optional.get() 抛 NoSuchElementException 每 tick 刷屏的根因；保留 v2.9 的 Stream.toList()->collect API28 修复",
+      "version": "2.10-nogetfix",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "40fbf0360cb0e31ad733fc739f45ee8ec4d7122f28d89d0cf5180256e9181797",
+      "sha256": "786e59ba86e2895ba1da4f8cd6132ed5639bd180401a787d83e30eca6c94dd78",
       "class": "org.example.FIsh"
     }
   ],
