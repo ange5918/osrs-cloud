@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 61,
+  "version": 62,
   "updated": "2026-12-07",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.13.6: 修复 fishReachable 判空写反(Optional)与两处 abs 取反写反(if-ltz→if-gez，否则距离恒 true)；含 aa 日志/local_player 真值优先",
-      "version": "2.13.6-reachable4",
+      "desc": "v2.13.7: fights() 的 aa 日志追加 Combat.style() 输出(验证 stylecache 修复后风格真值)；基于 v2.13.6-reachable4",
+      "version": "2.13.7-aastyle",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "2975c3f6fa2ad304f81b00d0d95bb9328dcd080a15b92fc9ef6582fee94dea3e",
+      "sha256": "c3de2090f0f4d06ca1360d2de58f2f243909e39ae077725b4e2a555f85bdce31",
       "class": "org.example.FIsh"
     }
   ],
