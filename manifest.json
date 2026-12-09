@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 54,
+  "version": 56,
   "updated": "2026-12-07",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.13.2: local_player() 优先 Game.player() 真值修复 playerIndex=-1 NPE；fish 侧 reachable 距离兜底，绕开 APK Collision.reachable 恒 false（fights() 卡住）",
-      "version": "2.13.2-reachable",
+      "desc": "v2.13.3: local_player() 真值优先修复 playerIndex=-1 NPE；fish 侧 reachable 距离兜底，绕开 APK Collision.reachable 恒 false（fights() 卡住）；修复 fishReachable 的 ART 校验错误",
+      "version": "2.13.3-reachable2",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "698206811ba2afe42e04f0a44d0873bfba748cfb3e651f00b6d74f547061744a",
+      "sha256": "c6c809109575333ec8665f13edc0331229e4d21f6686b589b66f4419b3f112d4",
       "class": "org.example.FIsh"
     }
   ],
