@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 51,
+  "version": 54,
   "updated": "2026-12-07",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.13: inventory_action(String...) 缓存一次 named 列表，修复 count()==1 与 collect().get(0) 二次查询导致 IndexOutOfBounds; 含 v2.12 listcache + v2.11 nextInt 边界修复",
-      "version": "2.13-invcache2",
+      "desc": "v2.13.2: local_player() 优先 Game.player() 真值修复 playerIndex=-1 NPE；fish 侧 reachable 距离兜底，绕开 APK Collision.reachable 恒 false（fights() 卡住）",
+      "version": "2.13.2-reachable",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "22f5be107cb016fb34aa8b2302fc5920c637fa44ff79abb2ea58fa978796d292",
+      "sha256": "698206811ba2afe42e04f0a44d0873bfba748cfb3e651f00b6d74f547061744a",
       "class": "org.example.FIsh"
     }
   ],
