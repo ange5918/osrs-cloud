@@ -26,7 +26,7 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.14: remove fishReachable(chebyshev-only), 38 calls back to official Collision.reachable(Coord); APK Collision wired to OfficialNav truth source",
+      "desc": "v2.15: npc log now shows npc.name()+dance+dist+pathSize (from C:/Fish source); official Collision.reachable preserved",
       "version": "2.15-npcname",
       "type": "dex",
       "path": "dex/fish.dex",
