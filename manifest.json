@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 62,
+  "version": 63,
   "updated": "2026-12-07",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.13.7: fights() 的 aa 日志追加 Combat.style() 输出(验证 stylecache 修复后风格真值)；基于 v2.13.6-reachable4",
-      "version": "2.13.7-aastyle",
+      "desc": "v2.14: remove fishReachable(chebyshev-only), 38 calls back to official Collision.reachable(Coord); APK Collision wired to OfficialNav truth source",
+      "version": "2.14-official",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "c3de2090f0f4d06ca1360d2de58f2f243909e39ae077725b4e2a555f85bdce31",
+      "sha256": "0090e7f0b2d72fe6f96c28d5ab20edf910b4ae765ba2d659845e1f4fcc31ed1a",
       "class": "org.example.FIsh"
     }
   ],
