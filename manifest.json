@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 64,
+  "version": 65,
   "updated": "2026-12-07",
   "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
   "scripts": [
@@ -26,11 +26,11 @@
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.15: npc log now shows npc.name()+dance+dist+pathSize (from C:/Fish source); official Collision.reachable preserved",
-      "version": "2.15-npcname",
+      "desc": "v2.16: fights()->wait(10)=6s test (only diff from v2.15 is q_tick->const 10); verify floating-window logger 1:1",
+      "version": "2.16-wait10",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "1b29d0bcd0c1cd145990773c65c4ffe878d86e94d73c6517873accb457632940",
+      "sha256": "ee3bac62500d39c2431125c9ea8fc85698899677b81255592f3a400c8f3fe735",
       "class": "org.example.FIsh"
     }
   ],
