@@ -1,36 +1,17 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 65,
-  "updated": "2026-12-07",
-  "description": "脚本容器仓库：Twilite_cow / Fish 走独立 dex，面板开关启停；myplugin 源码容器",
+  "version": 66,
+  "updated": "2026-12-24",
+  "description": "脚本容器仓库：仅保留 Fish（云端 dex 内存直载）",
   "scripts": [
-    {
-      "name": "myplugin",
-      "display": "MyPlugin",
-      "desc": "MyPlugin 杀鸡脚本(用户原始源码: lambda + Attack)",
-      "version": "3.5.2",
-      "type": "java",
-      "path": "src/myplugin.java",
-      "sha256": "41f6daafd9336308587502bf1db998908acd88452b011781b58f4739688265ce"
-    },
-    {
-      "name": "twilite_cow",
-      "display": "Twilite_cow",
-      "desc": "Twilite 官方 API 版 cow 脚本（容器动态加载，开关启停）",
-      "version": "1.0",
-      "type": "dex",
-      "path": "dex/twilite_cow.dex",
-      "sha256": "0c054f7e476d2e90141ffbd91377d20787dc215a6e7d1c290e85d8fd777cdf17",
-      "class": "org.example.Twilite_cow"
-    },
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.16: fights()->wait(10)=6s test (only diff from v2.15 is q_tick->const 10); verify floating-window logger 1:1",
-      "version": "2.16-wait10",
+      "desc": "v2.17: 源码更新版（ExamplePlugin -> FIsh，@Inject AccountLoginService 构造注入，自动登录/换服线程池）",
+      "version": "2.17",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "ee3bac62500d39c2431125c9ea8fc85698899677b81255592f3a400c8f3fe735",
+      "sha256": "66d58c8b8786c000057a35e6907d965298fb88896b24f93451a81f8e96166df9",
       "class": "org.example.FIsh"
     }
   ],
