@@ -1,17 +1,17 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 67,
+  "version": 68,
   "updated": "2026-12-24",
   "description": "脚本容器仓库：仅保留 Fish（云端 dex 内存直载）",
   "scripts": [
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.18: 最新源码重新编译版（Brutus 走位选点逻辑更新）",
-      "version": "2.18",
+      "desc": "v2.19: 最新源码重新编译版",
+      "version": "2.19",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "21f6b61f623d2501b581ea0923f148e3f23bc2b676a2e0ca377fc2a33d00a0a0",
+      "sha256": "4fc7c85a5d44d974d9783caa378ac85edcbd62b57680cfd29e038356998ea7d9",
       "class": "org.example.FIsh"
     }
   ],
