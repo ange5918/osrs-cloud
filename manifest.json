@@ -1,17 +1,17 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 75,
+  "version": 76,
   "updated": "2026-12-25",
   "description": "脚本容器仓库：仅保留 Fish（云端 dex 内存直载）",
   "scripts": [
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.26: 最新源码重新编译版",
-      "version": "2.26",
+      "desc": "v2.27: 最新源码重新编译版",
+      "version": "2.27",
       "type": "dex",
       "path": "dex/fish.dex",
-      "sha256": "f8433b85e1017a892a2f80228d3263f5d5b5262acda98af4a3f934d56ce43271",
+      "sha256": "59694393370b602e855561420a52c768238aaca3f2da24cf65d3e6c235791d31",
       "class": "org.example.FIsh"
     }
   ],
