@@ -1,13 +1,13 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 77,
+  "version": 78,
   "updated": "2026-12-25",
   "description": "脚本容器仓库：Fish / Twilite_cow 走独立 dex，云端内存直载",
   "scripts": [
     {
       "name": "fish",
       "display": "Fish",
-      "desc": "v2.27: 最新源码重新编译版",
+      "desc": "v2.27: 重新上传最新版",
       "version": "2.27",
       "type": "dex",
       "path": "dex/fish.dex",
