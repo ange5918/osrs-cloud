@@ -1,6 +1,6 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 104,
+  "version": 105,
   "updated": "2026-12-27",
   "description": "脚本容器仓库：Fish / Twilite_cow 走独立 dex，云端内存直载",
   "scripts": [
@@ -27,11 +27,11 @@
     {
       "name": "twilite_cow",
       "display": "Twilite_cow",
-      "desc": "1.10: 一键更新（最新源码自动编译）",
-      "version": "1.10",
+      "desc": "1.11: 一键更新（最新源码自动编译）",
+      "version": "1.11",
       "type": "dex",
       "path": "dex/twilite_cow.dex",
-      "sha256": "9c94a60ada63b90ddfc9bd5fa93ea691139d93de8020a595c2d5c3757945ae08",
+      "sha256": "9451b9495ff7d5e4a8dfa695a0e57bfea3b40f0c8ff18813db3d56785dc9e331",
       "class": "org.example.Twilite_cow"
     }
   ],
