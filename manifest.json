@@ -7,8 +7,8 @@
     {
       "name": "twilite_quest",
       "display": "Twilite_Quest",
-      "desc": "0.1: 一键更新（最新源码自动编译）",
-      "version": "0.1",
+      "desc": "1.0: 一键更新（最新源码自动编译）",
+      "version": "1.0",
       "type": "dex",
       "path": "dex/twilite_quest.dex",
       "sha256": "37e39d6f0536f7ce6c0765d94560aff9a7d12599cc137409f44cb1b8c0fc61ab",
