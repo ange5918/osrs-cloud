@@ -1,17 +1,17 @@
 {
   "repo": "osrs-cloud-local",
-  "version": 110,
+  "version": 111,
   "updated": "2026-12-27",
   "description": "脚本容器仓库：Fish / Twilite_cow 走独立 dex，云端内存直载",
   "scripts": [
     {
       "name": "twilite_quest",
       "display": "Twilite_Quest",
-      "desc": "1.6: 一键更新（最新源码自动编译）",
-      "version": "1.6",
+      "desc": "1.7: 一键更新（最新源码自动编译）",
+      "version": "1.7",
       "type": "dex",
       "path": "dex/twilite_quest.dex",
-      "sha256": "3107f4ce28674d3ba204f269b42d70ccf7ba17f8c53e61dd3bd7f906f4832551",
+      "sha256": "a975dd86f37aba4afe2046a0d32c37b2f42b0733ff9d72675d56da1a306fb115",
       "class": "org.example.Twilite_Quest"
     },
     {
